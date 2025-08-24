@@ -29,7 +29,7 @@ public class App {
             System.out.println("Digite o valor que você deseja depositar:");
             var depositoConta = scanner.nextDouble();
             conta.depositar(depositoConta);   
-            System.out.println("Para continuar no programa digite n para sair digite 0:");
+            System.out.println("Para continuar no programa digite n para sair digite s:");
             i = scanner.next(); 
                 break;
             case 4:
